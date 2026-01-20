@@ -27,9 +27,6 @@ public class Main {
         System.out.println("\n[3] 야간반: 강아지 바리스타 근무");
         CoffeeMaker mungmungee = new DogBarista();
         Cashier nightCashier = new Cashier(mungmungee); // 다형성: RobotBarista -> CoffeeMaker
-
-        // 중요: 손님이나 캐셔 코드는 하나도 바뀌지 않았는데,
-        // 바리스타가 바뀌니까 커피 만드는 방식(로그)이 바뀜! -> 다형성의 매력
         customer.order("카푸치노", nightCashier);
     }
 }
