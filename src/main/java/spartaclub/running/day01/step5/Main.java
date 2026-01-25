@@ -13,13 +13,11 @@ public class Main {
         Cashier morningCashier = OrderContext.configMorningShift();
         customer.order("아이스 아메리카노", morningCashier);
 
-
         // [2] 오후 타임
         // "오후반 세팅해줘"
         System.out.println("\n[2] 오후반 영업 시작");
         Cashier afternoonCashier = OrderContext.configAfternoonShift();
         customer.order("따뜻한 라떼", afternoonCashier);
-
 
         // [3] 야간 타임
         // "야간반 세팅해줘"
